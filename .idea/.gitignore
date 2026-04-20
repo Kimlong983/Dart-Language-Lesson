@@ -1,0 +1,23 @@
+# Dart/Flutter specific
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+
+# VS Code (if you sometimes switch editors)
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
