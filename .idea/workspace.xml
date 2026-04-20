@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="572c504f-23c6-4bbe-9e36-f58486e19117" name="Changes" comment="feat:first init project of dart language">
+    <list default="true" id="572c504f-23c6-4bbe-9e36-f58486e19117" name="Changes" comment="feat(init-project): First init project dart language">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -20,6 +20,19 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <excluded-from-favorite>
+      <branch-storage>
+        <map>
+          <entry type="LOCAL">
+            <value>
+              <list>
+                <branch-info repo="$PROJECT_DIR$/Dart-Language-Lesson" source="main" />
+              </list>
+            </value>
+          </entry>
+        </map>
+      </branch-storage>
+    </excluded-from-favorite>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
@@ -76,7 +89,8 @@
       <workItem from="1776648569562" duration="2313000" />
       <workItem from="1776651751121" duration="1402000" />
       <workItem from="1776653344610" duration="14000" />
-      <workItem from="1776653586858" duration="298000" />
+      <workItem from="1776653586858" duration="420000" />
+      <workItem from="1776655523469" duration="42000" />
     </task>
     <task id="LOCAL-00001" summary="feat:first init project of dart language">
       <option name="closed" value="true" />
@@ -86,7 +100,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776652996024</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="feat(init-project): First init project dart language">
+      <option name="closed" value="true" />
+      <created>1776653907821</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1776653907821</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -105,6 +127,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat:first init project of dart language" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat:first init project of dart language" />
+    <MESSAGE value="feat(init-project): First init project dart language" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(init-project): First init project dart language" />
   </component>
 </project>
